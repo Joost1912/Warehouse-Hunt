@@ -1,0 +1,41 @@
+# Unity generated
+/Warehouse Hunt/[Ll]ibrary/
+/Warehouse Hunt/[Tt]emp/
+/Warehouse Hunt/[Oo]bj/
+/Warehouse Hunt/[Bb]uild/
+/Warehouse Hunt/[Bb]uilds/
+/Warehouse Hunt/[Ll]ogs/
+/Warehouse Hunt/[Uu]ser[Ss]ettings/
+/Warehouse Hunt/[Mm]emoryCaptures/
+/Warehouse Hunt/[Rr]ecordings/
+
+# IDE
+.vs/
+.idea/
+*.csproj
+*.sln
+*.slnx
+*.suo
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+
+# Blender backups
+*.blend1
+*.blend2
+__pycache__/
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Crash reports
+sysinfo.txt
+crashlytics-build.properties
